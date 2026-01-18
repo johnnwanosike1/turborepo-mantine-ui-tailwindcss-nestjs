@@ -7,7 +7,8 @@ This is a community-maintained example. If you experience a problem, please subm
 Run the following command:
 
 ```bash
-npx create-turbo@latest -e with-nestjs
+git clone https://github.com/johnnwanosike1/turborepo-mantine-ui-tailwindcss-nestjs.git
+cd turborepo-mantine-ui-tailwindcss-nestjs
 ```
 
 ## What's inside?
@@ -23,6 +24,7 @@ This Turborepo includes the following packages & apps:
 │   └── web                       # Next.js app (https://nextjs.org).
 └── packages
     ├── @repo/api                 # Shared `NestJS` resources.
+    ├── @repo/tailwind-config     # Shared `Tailwind` resources.
     ├── @repo/eslint-config       # `eslint` configurations (includes `prettier`)
     ├── @repo/jest-config         # `jest` configurations
     ├── @repo/typescript-config   # `tsconfig.json`s used throughout the monorepo
